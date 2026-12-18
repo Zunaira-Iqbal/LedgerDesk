@@ -31,6 +31,7 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files
+.env
 .env.*.local
 !.env.example
 
@@ -41,7 +42,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 package.json.tmp
-config.bat
 # PolinRider / supply-chain malware leftovers
 /init
 /api.js
@@ -51,3 +51,9 @@ branch_structure.json
 .vscode/eslint-check.sh
 .vscode/eslint-check.cmd
 .vscode/in*
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+!.env.*.example
